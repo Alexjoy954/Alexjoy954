@@ -1,6 +1,6 @@
 [![Alex Joy — Cybersecurity Researcher and Penetration Tester in Kerala, India](banner.png)](https://alexjoy954.github.io/)
 
-[**Portfolio ↗**](https://alexjoy954.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/alex-joy-543619279) · [Résumé (PDF) ↗](https://alexjoy954.github.io/Alex-Joy-Resume.pdf)
+[**Portfolio ↗**](https://alexjoy954.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/alex-joy-543619279)
 
 I’m Alex, a Computer Science and Design graduate focused on web, API and Android security. My projects help people check suspicious links and keep track of the devices on their networks.
 
