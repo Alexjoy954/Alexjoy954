@@ -28,7 +28,7 @@ I built a network inventory tool using only the Python standard library. CSV wor
 
 ## Background
 
-I earned a **B.Tech in Computer Science and Design** at APJ Abdul Kalam Technological University (2022–2026). During four months at **Emergio Games** in 2025, I developed and tested player movement, collision detection and physics simulations in Unity.
+I earned a **B.Tech in Computer Science and Design** at APJ Abdul Kalam Technological University (2022–2026).
 
 ## Certifications and highlights
 
