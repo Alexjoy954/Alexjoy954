@@ -2,7 +2,7 @@
 
 [**Portfolio ↗**](https://alexjoy954.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/alex-joy-543619279)
 
-I’m Alex, a Computer Science and Design graduate focused on web, API and Android security. My projects help people check suspicious links and keep track of the devices on their networks.
+Computer Science and Design graduate focused on cybersecurity, penetration testing, and vulnerability research, with hands-on experience in Web, API, and Android security.
 
 ## Selected projects
 
